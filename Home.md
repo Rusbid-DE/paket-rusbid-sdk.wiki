@@ -68,11 +68,6 @@ foreach($package->getErrors() as $error)
     echo __LINE__ . ' | ' . $error . '<br>';
 }
 ```
-
-## Документация
-
-Перейдите на страницу [**Wiki**](https://github.com/motokraft/paket-rusbid-sdk/wiki) что бы получить подробную документацию об использовании библиотеки с примерами.
-
 ## Лицензия
 
 Эта библиотека находится под лицензией MIT License.
